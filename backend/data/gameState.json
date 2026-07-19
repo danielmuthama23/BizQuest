@@ -1,0 +1,18 @@
+{
+  "playerName": "Founder",
+  "chapter": 1,
+  "chapterTitle": "The Idea",
+  "companyName": "Unnamed Startup",
+  "cash": 50000,
+  "monthlyBurn": 6000,
+  "runwayMonths": 8,
+  "mrr": 0,
+  "headcount": 1,
+  "equity": { "founder": 100, "investors": 0, "esop": 0 },
+  "orgChart": { "CEO": [] },
+  "productStage": "idea",
+  "reputation": 50,
+  "milestones": [],
+  "decisionLog": [],
+  "fundingRounds": []
+}
