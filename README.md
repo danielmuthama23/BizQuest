@@ -2,7 +2,7 @@
 
 *"Build an AI company one decision at a time."*
 
-![App Screenshot](./frontend/src/asset/bizquest.png)
+![App Screenshot](./bizquest.png)
 
 
 A full-stack Reasoning Agent platform disguised as a business-simulation game.
