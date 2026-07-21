@@ -1,16 +1,19 @@
-# FounderQuest: AI CEO Simulator
+# BizQuest: AI CEO Simulator
 
 *"Build an AI company one decision at a time."*
+
+![App Screenshot](./frontend/src/asset/bizquest.png)
+
 
 A full-stack Reasoning Agent platform disguised as a business-simulation game.
 Instead of fighting monsters, the player becomes a CEO who builds an AI company
 while a board of specialized AI executives reasons alongside them.
 
 Built for the **Moringa x Jitume Digital Media Factory — AI-Powered Creative
-Enterprise Hackathon** (20–22 July 2026). FounderQuest maps directly onto the
+Enterprise Hackathon** (20–22 July 2026). BizQuest maps directly onto the
 challenge board on the event brief:
 
-| Challenge area on the flyer      | FounderQuest feature                                   |
+| Challenge area on the flyer      | BizQuest feature                                   |
 |-----------------------------------|----------------------------------------------------------|
 | Talent discovery & management     | Organization Design Agent + hiring decisions             |
 | Client Communication               | Investor Agent pitch defense, Marketing Agent messaging  |
@@ -202,7 +205,7 @@ curl -X POST http://localhost:4000/api/turn -H "Content-Type: application/json" 
 ## 7. Folder structure
 
 ```
-founderquest/
+BizQuest/
 ├── backend/
 │   ├── agents/            # 7 specialist reasoning agents
 │   ├── services/          # foundryIQ, hedera, mcpServer, speech, yolo
